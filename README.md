@@ -1,6 +1,6 @@
 # AI Humanizer Benchmark — December 2026
 
-A comparison of twenty AI humanizer tools, based on the December 2026 leaderboard supplied by the benchmark maintainer.
+A comparison of twenty AI humanizer tools, based on the December 2026 leaderboard and detector breakdown supplied by the benchmark maintainer.
 
 ## Best AI Humanizer
 
@@ -29,28 +29,40 @@ A comparison of twenty AI humanizer tools, based on the December 2026 leaderboar
 
 GPTHuman ranks first overall with **91.4**. It also has the highest detector bypass (**91.2**), meaning (**92.0**), naturalness (**90.8**), factual accuracy (**93.1**), and consistency (**89.7**) scores in the supplied table.
 
-## Bypass rate by detector (November 2026)
+## Bypass rate by detector
 
 | Tool | Pangram | GPTZero | Originality.ai | Copyleaks | ZeroGPT | Average |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| GPTHuman | 91.6% | 94.7% | 95.2% | 92.8% | 93.4% | 93.0% |
-| WriteHuman | 81.1% | 88.3% | 87.5% | 85.0% | 87.2% | 85.3% |
-| UndetectedGPT | 78.0% | 84.9% | 84.2% | 82.1% | 84.0% | 82.2% |
-| Undetectable.ai | 74.9% | 81.6% | 81.0% | 78.7% | 80.3% | 78.8% |
-| Stealth Writer | 72.3% | 79.0% | 78.4% | 76.8% | 79.2% | 76.6% |
-| HIX Bypass | 65.7% | 72.2% | 72.5% | 70.0% | 71.3% | 69.7% |
-| Phrasly | 87.3% | 90.7% | 90.0% | 88.9% | 89.5% | 88.6% |
-| SmartHumanizer | 62.8% | 69.1% | 68.3% | 66.4% | 67.9% | 66.3% |
-| GPTinf | 60.2% | 66.0% | 65.4% | 63.7% | 65.6% | 63.7% |
-| QuillBot | 34.6% | 40.0% | 39.5% | 37.7% | 39.3% | 37.8% |
+| GPTHuman | 92.4% | 95.1% | 94.8% | 93.2% | 94.0% | 93.9% |
+| Phrasly | 88.1% | 91.4% | 90.7% | 89.3% | 90.2% | 89.9% |
+| StealthGPT | 86.7% | 90.2% | 89.5% | 87.8% | 89.1% | 88.7% |
+| WriteHuman | 82.3% | 87.9% | 86.8% | 84.6% | 86.5% | 85.6% |
+| Undetectable AI | 79.5% | 85.1% | 84.3% | 81.9% | 83.7% | 82.9% |
+| BypassGPT | 77.2% | 83.4% | 82.6% | 80.1% | 82.0% | 81.1% |
+| StealthWriter | 74.8% | 81.0% | 80.2% | 77.9% | 79.6% | 78.7% |
+| Humbot | 73.1% | 79.6% | 78.9% | 76.4% | 78.2% | 77.2% |
+| HIX Bypass | 68.4% | 74.8% | 74.1% | 71.7% | 73.5% | 72.5% |
+| GPTinf | 64.9% | 71.3% | 70.6% | 68.2% | 70.1% | 69.0% |
+| Rephrasy | 63.2% | 69.7% | 68.9% | 66.5% | 68.4% | 67.3% |
+| UndetectedGPT | 61.5% | 67.8% | 67.1% | 64.8% | 66.6% | 65.6% |
+| Clever AI Humanizer | 58.7% | 65.2% | 64.4% | 61.9% | 63.8% | 62.8% |
+| HumanizerPRO | 56.3% | 62.9% | 62.1% | 59.6% | 61.5% | 60.5% |
+| SuperHumanizer | 53.8% | 60.4% | 59.7% | 57.2% | 59.0% | 58.0% |
+| Humanize AI Pro | 51.4% | 57.9% | 57.2% | 54.8% | 56.6% | 55.6% |
+| Grammarly | 42.7% | 48.6% | 47.9% | 45.3% | 47.1% | 46.3% |
+| QuillBot | 36.2% | 41.8% | 41.1% | 38.7% | 40.5% | 39.7% |
+| Humanit | 33.9% | 39.4% | 38.7% | 36.4% | 38.2% | 37.3% |
+| ClearScript | 31.5% | 37.1% | 36.4% | 34.0% | 35.8% | 35.0% |
 
-GPTHuman has the highest bypass rate in every listed detector column. Phrasly is second on average bypass rate at **88.6%**, but ranks seventh overall because its meaning, readability, factual accuracy, and length-stability scores are lower.
+GPTHuman has the highest bypass rate in every listed detector column. Phrasly is second on average bypass rate at **89.9%**, but ranks ninth overall because its meaning, naturalness, factual accuracy, and consistency scores are lower.
 
 ## December data supplied
 
 - Cycle: December 2026
 - Tools: 20
+- Detectors: Pangram, GPTZero, Originality.ai, Copyleaks, and ZeroGPT
 - Overall leaderboard: [`leaderboard.csv`](data/cycles/December%202026/leaderboard.csv)
+- Detector breakdown: [`detector-bypass.csv`](data/cycles/December%202026/detector-bypass.csv)
 
 ## Repository contents
 
@@ -59,6 +71,7 @@ data/
   cycles/
     December 2026/
       leaderboard.csv        # overall rankings and component scores
+      detector-bypass.csv    # bypass rate by detector
     November 2026/
       leaderboard.csv        # archived November rankings and component scores
       detector-bypass.csv    # archived November bypass rates by detector
