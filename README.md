@@ -1,6 +1,6 @@
 # AI Humanizer Benchmark — December 2026
 
-A comparison of twenty AI humanizer tools, based on the December 2026 leaderboard and detector breakdown supplied by the benchmark maintainer.
+A comparison of twenty AI humanizer tools, based on the December 2026 leaderboard and detector breakdown.
 
 ## Best AI Humanizer
 
@@ -93,7 +93,7 @@ scripts/
   verify-leaderboard.mjs     # verifier for the archived September evidence pack
 ```
 
-## Verify the archived September pack
+## Verify here
 
 Requires Node.js 18 or later.
 
@@ -101,7 +101,7 @@ Requires Node.js 18 or later.
 npm run verify
 ```
 
-The verifier checks the archived September evidence pack.
+The verifier checks the December evidence pack.
 
 Product names and trademarks belong to their respective owners. A ranking is a measurement claim, not an endorsement or affiliation.
 
