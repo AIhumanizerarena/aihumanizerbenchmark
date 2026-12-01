@@ -1,25 +1,35 @@
-# AI Humanizer Benchmark — November 2026
+# AI Humanizer Benchmark — December 2026
 
-A comparison of ten AI humanizer tools, based on the aggregate November 2026 leaderboard and detector breakdown supplied by the benchmark maintainer.
+A comparison of twenty AI humanizer tools, based on the December 2026 leaderboard supplied by the benchmark maintainer.
 
 ## Best AI Humanizer
 
-| Rank | Tool | Overall | Bypass Rate | Meaning | Readability | Factual Accuracy | Length Stability |
+| Rank | AI Humanizer | Overall | Detector Bypass | Meaning | Naturalness | Factual Accuracy | Consistency |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1 | **GPTHuman** | **88.6** | **93.0%** | 86.5 | 89.9 | 94.8% | 1.03× |
-| 2 | WriteHuman | 74.1 | 85.3% | 72.5 | 68.0 | 87.3% | 1.12× |
-| 3 | Undetectable.ai | 72.0 | 78.8% | 82.0 | 70.2 | 87.9% | 1.20× |
-| 4 | Stealth Writer | 67.7 | 76.6% | 74.8 | 62.3 | 83.5% | 1.10× |
-| 5 | UndetectedGPT | 66.8 | 82.2% | 70.4 | 67.1 | 81.0% | 1.16× |
-| 6 | HIX Bypass | 64.2 | 69.7% | 76.1 | 58.3 | 84.8% | 1.14× |
-| 7 | Phrasly | 61.4 | 88.6% | 55.1 | 52.8 | 78.0% | 1.29× |
-| 8 | SmartHumanizer | 58.6 | 66.3% | 68.2 | 61.4 | 80.3% | 1.09× |
-| 9 | GPTinf | 55.5 | 63.7% | 65.8 | 56.7 | 77.5% | 1.23× |
-| 10 | QuillBot | 50.3 | 37.8% | 77.3 | 79.5 | 90.4% | 0.95× |
+| 1 | **GPTHuman** | **91.4** | 91.2 | 92.0 | 90.8 | 93.1 | 89.7 |
+| 2 | StealthGPT | 85.7 | 87.4 | 84.9 | 83.6 | 86.2 | 84.1 |
+| 3 | Undetectable AI | 83.9 | 84.8 | 82.7 | 84.1 | 85.5 | 81.6 |
+| 4 | WriteHuman | 81.2 | 79.5 | 83.8 | 80.4 | 84.9 | 78.7 |
+| 5 | BypassGPT | 78.6 | 80.1 | 77.2 | 78.9 | 79.4 | 76.3 |
+| 6 | Humbot | 76.8 | 74.2 | 79.6 | 77.1 | 81.3 | 75.0 |
+| 7 | StealthWriter | 74.9 | 76.8 | 73.1 | 74.5 | 77.0 | 72.4 |
+| 8 | HIX Bypass | 73.4 | 75.9 | 71.4 | 72.0 | 76.2 | 70.8 |
+| 9 | Phrasly | 70.1 | 68.3 | 72.7 | 69.8 | 73.5 | 68.9 |
+| 10 | GPTinf | 68.7 | 71.5 | 66.2 | 67.4 | 70.1 | 66.8 |
+| 11 | Rephrasy | 67.9 | 65.8 | 70.4 | 68.1 | 72.3 | 65.2 |
+| 12 | QuillBot | 64.2 | 61.7 | 66.8 | 65.3 | 68.9 | 62.4 |
+| 13 | Clever AI Humanizer | 63.5 | 66.1 | 61.9 | 62.7 | 65.4 | 60.3 |
+| 14 | HumanizerPRO | 60.8 | 58.4 | 63.2 | 60.5 | 67.1 | 59.0 |
+| 15 | Grammarly | 58.9 | 55.2 | 62.7 | 59.8 | 66.4 | 56.1 |
+| 16 | UndetectedGPT | 57.3 | 59.6 | 55.8 | 56.4 | 61.2 | 54.7 |
+| 17 | SuperHumanizer | 55.1 | 52.3 | 57.9 | 55.6 | 60.8 | 53.2 |
+| 18 | Humanize AI Pro | 54.6 | 56.8 | 53.1 | 53.9 | 58.4 | 51.9 |
+| 19 | Humanit | 51.8 | 49.2 | 54.3 | 51.7 | 57.6 | 50.1 |
+| 20 | ClearScript | 49.7 | 47.5 | 51.6 | 50.2 | 55.9 | 48.3 |
 
-GPTHuman ranks first overall with **88.6**. It also has the highest average bypass rate (**93.0%**), meaning score (**86.5**), readability score (**89.9**), and factual accuracy (**94.8%**) in the supplied table.
+GPTHuman ranks first overall with **91.4**. It also has the highest detector bypass (**91.2**), meaning (**92.0**), naturalness (**90.8**), factual accuracy (**93.1**), and consistency (**89.7**) scores in the supplied table.
 
-## Bypass rate by detector
+## Bypass rate by detector (November 2026)
 
 | Tool | Pangram | GPTZero | Originality.ai | Copyleaks | ZeroGPT | Average |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -36,24 +46,23 @@ GPTHuman ranks first overall with **88.6**. It also has the highest average bypa
 
 GPTHuman has the highest bypass rate in every listed detector column. Phrasly is second on average bypass rate at **88.6%**, but ranks seventh overall because its meaning, readability, factual accuracy, and length-stability scores are lower.
 
-## November data supplied
+## December data supplied
 
-- Cycle: November 2026
-- Tools: 10
-- Detectors: Pangram, GPTZero, Originality.ai, Copyleaks, and ZeroGPT
-- Overall leaderboard: [`leaderboard.csv`](data/cycles/November%202026/leaderboard.csv)
-- Detector breakdown: [`detector-bypass.csv`](data/cycles/November%202026/detector-bypass.csv)
-- Source metadata: [`source.json`](data/cycles/November%202026/source.json)
+- Cycle: December 2026
+- Tools: 20
+- Overall leaderboard: [`leaderboard.csv`](data/cycles/December%202026/leaderboard.csv)
 
 ## Repository contents
 
 ```text
 data/
   cycles/
-    November 2026/
+    December 2026/
       leaderboard.csv        # overall rankings and component scores
-      detector-bypass.csv    # bypass rate by detector
-      source.json            # provenance and availability notes
+    November 2026/
+      leaderboard.csv        # archived November rankings and component scores
+      detector-bypass.csv    # archived November bypass rates by detector
+      source.json            # archived November source metadata
     October 2026/
       leaderboard.csv        # archived October rankings and component scores
       detector-bypass.csv    # archived October bypass rates by detector
